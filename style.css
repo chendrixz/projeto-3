@@ -1,0 +1,45 @@
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    /* Fundo creme suave com espaçamento aumentado */
+    background-color: #faf9f6;
+    color: #333333;
+    padding: 30px 15px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+h1 {
+    /* Alinhaar à esquerda com o resto */
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+    color: #222222;
+    font-size: 26px;
+    border-bottom: 2px solid #e0ddd5;
+    padding-bottom: 10px;
+}
+
+.cartao {
+	 /* Borda fina e simples */
+    background-color: #ffffff;
+    padding: 18px 22px;
+    margin: 16px auto;
+    max-width: 600px;
+    border: 1px solid #dcd9d0;
+    border-radius: 6px;
+}
+
+h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #444444;
+    font-size: 19px;
+}
+
+	/* Destacar os resultados (true/false) */
+b {
+    background-color: #eef2f5;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 17px;
+}
