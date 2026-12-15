@@ -65,9 +65,16 @@ autorizacao = false;
 let aluno2 = (idade >= 15 && idade <= 18) && (autorizacao === true);
 // Dá false: tem a idade entre 15 e 18, mas como usamos && (E), e o aluno não tem autorização, dá false.
 
+idade = 14;
+autorizacao = true;
+
+let aluno3 = (idade >= 15 && idade <= 18) && (autorizacao === true);
+// Dá false: não tem idade entre 15 e 18 E tem autorização, pelo mesmo motivo dá false.
+
 tela.innerHTML += `
 <div class="cartao">
     <h3>4. Teste do Aluno</h3>
     16 anos + Autorização : <b>${aluno1}</b> <br>
-    16 anos + Sem Autorização : <b>${aluno2}</b>
+    16 anos + Sem Autorização : <b>${aluno2}</b> <br>
+	14 anos + Autorização : <b>${aluno3}</b>
 </div>`;
